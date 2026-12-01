@@ -49,6 +49,12 @@
       "description": "Group infrastructure (Terraform/Ansible) updates",
       "matchManagers": ["terraform", "ansible-galaxy", "pip_requirements"],
       "groupName": "infrastructure"
+    },
+    {
+      "description": "Digest updates have no release timestamp, which keeps minimumReleaseAge pending",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["digest", "pin", "pinDigest"],
+      "minimumReleaseAge": null
     }
   ],
   "prConcurrentLimit": 5,
