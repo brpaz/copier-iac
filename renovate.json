@@ -1,21 +1,13 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>brpaz/renovate-config"
-  ],
+  "extends": ["github>brpaz/renovate-config"],
   "github-actions": {
-    "managerFilePatterns": [
-      "/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"
-    ]
+    "managerFilePatterns": ["/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"]
   },
   "packageRules": [
     {
       "description": "Group infrastructure (Terraform/Ansible) updates",
-      "matchManagers": [
-        "terraform",
-        "ansible-galaxy",
-        "pip_requirements"
-      ],
+      "matchManagers": ["terraform", "ansible-galaxy", "pip_requirements"],
       "groupName": "infrastructure"
     }
   ]
